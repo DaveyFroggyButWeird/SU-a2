@@ -1,0 +1,10 @@
+bin/
+obj/
+**/bin/
+**/obj/
+.vscode/
+.idea/
+*.log
+*~
+.cache/
+
