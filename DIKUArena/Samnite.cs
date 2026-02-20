@@ -2,7 +2,7 @@ namespace DIKUArena;
 
 using System;
 
-class Samnite : Gladiator {
+public class Samnite : Gladiator {
     public Samnite(string name) : base(name, 20, 6, 5, 10, 1) {
     }
 

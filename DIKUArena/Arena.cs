@@ -3,7 +3,7 @@ namespace DIKUArena;
 using System;
 using System.Collections.Generic;
 
-class Arena {
+public class Arena {
     public Arena() {
     }
 

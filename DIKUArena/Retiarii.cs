@@ -2,7 +2,7 @@ namespace DIKUArena;
 
 using System;
 
-class Retiarii : Gladiator {
+public class Retiarii : Gladiator {
     // why does this guy have less health than everyone else lol
     public Retiarii(string name) : base(name, 15, 4, 15, 10, 1) {
     }

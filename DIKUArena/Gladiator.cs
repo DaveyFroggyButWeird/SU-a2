@@ -2,7 +2,7 @@ namespace DIKUArena;
 
 using System;
 
-class Gladiator {
+public class Gladiator {
     private Random rand = new Random();
 
 

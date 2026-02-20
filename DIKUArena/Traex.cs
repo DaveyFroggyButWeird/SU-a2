@@ -2,7 +2,7 @@ namespace DIKUArena;
 
 using System;
 
-class Traex : Gladiator {
+public class Traex : Gladiator {
     public Traex(string name) : base(name, 30, 4, 10, 15, 1) {
     }
 
